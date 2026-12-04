@@ -1,12 +1,12 @@
 <!--
   Profile README for github.com/adityatawde9699
-  Banner assets live in ./assets (light + dark variants, switched by <picture>).
+  Banner assets live in (light + dark variants, switched by <picture>).
   Activity cards are served from a self-hosted github-readme-stats instance.
 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
   <img alt="Aditya S. Tawde — AI Systems Builder. B.Tech AI &amp; Data Science, MGM University." src="./assets/header-dark.svg" width="100%">
 </picture>
 
